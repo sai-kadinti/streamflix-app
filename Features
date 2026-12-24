@@ -1,0 +1,15 @@
+Feature	            Description
+------------------------------------------------------
+Home page	        Netflix-inspired dark interface
+Navigation	        Home, Movies, Series, My List
+Movie catalog	    Display movie posters and titles
+Categories	        Action, Comedy, Sci-Fi, Drama
+YouTube trailers	Play embedded YouTube videos
+Search	            Search movies by title
+Movie details	    Show description, genre and rating
+My List	            Add/remove movies from watchlist
+Responsive UI	    Support desktop and mobile
+
+
+
+

@@ -1,0 +1,21 @@
+Steps to Follow:
+---------------
+#Clone the Repo
+
+#Build the project
+mvn clean package -DskipTests
+
+#Run the application
+java -jar target/app.jar
+
+
+How to change application port:
+-------------------------------
+#Method 1: using application.properties file
+change server.port=9999 in src/main/resources/application.properties
+
+#Method 2: Change port while starting (temporary)
+java -jar target/app.jar --server.port=9999
+
+#Method 3: Pass port as a command-line argument through environment
+SERVER_PORT=9999 java -jar target/app.jar
